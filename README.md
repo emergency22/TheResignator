@@ -68,11 +68,6 @@ This project was inspired after reading [this](https://fortune-com.cdn.ampprojec
 ---
 ## Contact
 
-Alex Murillo - alex.d.murillo@protonmail.com
-<br>
-<a href="https://www.linkedin.com/in/alexdmurillo/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-brightgreen"></a>
-
-
 
 
 
